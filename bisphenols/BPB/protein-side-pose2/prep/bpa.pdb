@@ -1,0 +1,68 @@
+CRYST1   81.000   81.000   81.000  90.00  90.00  90.00 P 1           1
+ATOM      1  C1  INI I   1       9.603  -3.761  -0.720  1.00  0.00      INI  C  
+ATOM     14  O1  INI I   1      12.185  -0.283  -5.649  1.00  0.00      INI  O  
+ATOM      2  C2  INI I   1      10.285  -2.379  -0.651  1.00  0.00      INI  C  
+ATOM     26  O2  INI I   1       6.596   0.633   2.893  1.00  0.00      INI  O  
+ATOM      3  C3  INI I   1      11.700  -2.587   0.056  1.00  0.00      INI  C  
+ATOM      6  C4  INI I   1      10.658  -1.817  -2.072  1.00  0.00      INI  C  
+ATOM      7  C5  INI I   1      11.038  -2.696  -3.121  1.00  0.00      INI  C  
+ATOM      8  C6  INI I   1      11.330  -2.139  -4.348  1.00  0.00      INI  C  
+ATOM      9  C7  INI I   1      11.532  -0.768  -4.471  1.00  0.00      INI  C  
+ATOM     10  C8  INI I   1      11.262   0.157  -3.408  1.00  0.00      INI  C  
+ATOM     11  C9  INI I   1      10.735  -0.355  -2.223  1.00  0.00      INI  C  
+ATOM     18  C10 INI I   1       9.394  -1.467   0.311  1.00  0.00      INI  C  
+ATOM     19  C11 INI I   1       9.432  -1.554   1.717  1.00  0.00      INI  C  
+ATOM     20  C12 INI I   1       8.559  -0.919   2.565  1.00  0.00      INI  C  
+ATOM     21  C13 INI I   1       7.600  -0.045   2.082  1.00  0.00      INI  C  
+ATOM     22  C14 INI I   1       7.497   0.135   0.667  1.00  0.00      INI  C  
+ATOM     23  C15 INI I   1       8.422  -0.540  -0.210  1.00  0.00      INI  C  
+ATOM     30  H1  INI I   1       9.096  -4.021   0.233  1.00  0.00      INI  H  
+ATOM     31  H2  INI I   1      10.358  -4.550  -0.922  1.00  0.00      INI  H  
+ATOM     32  H3  INI I   1       8.853  -3.791  -1.535  1.00  0.00      INI  H  
+ATOM      4  H4  INI I   1      12.375  -3.167  -0.606  1.00  0.00      INI  H  
+ATOM      5  H5  INI I   1      11.609  -3.148   1.000  1.00  0.00      INI  H  
+ATOM     33  H6  INI I   1      12.170  -1.606   0.268  1.00  0.00      INI  H  
+ATOM     17  H7  INI I   1      10.992  -3.768  -3.006  1.00  0.00      INI  H  
+ATOM     16  H8  INI I   1      11.584  -2.793  -5.169  1.00  0.00      INI  H  
+ATOM     15  H9  INI I   1      12.762  -0.993  -5.996  1.00  0.00      INI  H  
+ATOM     13  H10 INI I   1      11.429   1.212  -3.545  1.00  0.00      INI  H  
+ATOM     12  H11 INI I   1      10.546   0.304  -1.394  1.00  0.00      INI  H  
+ATOM     29  H12 INI I   1      10.140  -2.228   2.180  1.00  0.00      INI  H  
+ATOM     28  H13 INI I   1       8.633  -1.079   3.634  1.00  0.00      INI  H  
+ATOM     27  H14 INI I   1       6.790   0.417   3.832  1.00  0.00      INI  H  
+ATOM     25  H15 INI I   1       6.734   0.778   0.262  1.00  0.00      INI  H  
+ATOM     24  H16 INI I   1       8.288  -0.435  -1.273  1.00  0.00      INI  H  
+CONECT    1    2   30   31   32
+CONECT    2    1    3    6   18
+CONECT    3    2    4    5   33
+CONECT    4    3
+CONECT    5    3
+CONECT    6    2    7   11
+CONECT    7    6    8   17
+CONECT    8    7    9   16
+CONECT    9    8   14   10
+CONECT   10    9   11   13
+CONECT   11    6   10   12
+CONECT   12   11
+CONECT   13   10
+CONECT   14   15    9
+CONECT   15   14
+CONECT   16    8
+CONECT   17    7
+CONECT   18    2   19   23
+CONECT   19   18   20   29
+CONECT   20   19   21   28
+CONECT   21   20   26   22
+CONECT   22   21   23   25
+CONECT   23   18   22   24
+CONECT   24   23
+CONECT   25   22
+CONECT   26   27   21
+CONECT   27   26
+CONECT   28   20
+CONECT   29   19
+CONECT   30    1
+CONECT   31    1
+CONECT   32    1
+CONECT   33    3
+END

@@ -1,0 +1,80 @@
+CRYST1   81.000   81.000   81.000  90.00  90.00  90.00 P 1           1
+ATOM     42  O1  BPS     1       6.644   0.594   2.848  1.00  2.00      BPS  O  
+ATOM     46 O002 BPS     1      11.677  -2.449   0.043  1.00  1.00      BPS  O  
+ATOM     47 C003 BPS     1      10.597  -1.515  -2.120  1.00  1.00      BPS  C  
+ATOM     34  C4  BPS     1       9.354  -1.456   0.413  1.00  2.00      BPS  C  
+ATOM     48 O004 BPS     1       9.671  -3.614  -0.999  1.00  1.00      BPS  O  
+ATOM     35  C5  BPS     1       9.339  -1.685   1.815  1.00  2.00      BPS  C  
+ATOM     36  C6  BPS     1       8.583  -0.834   2.593  1.00  2.00      BPS  C  
+ATOM     49 C007 BPS     1      10.558  -0.106  -2.124  1.00  1.00      BPS  C  
+ATOM     37  C7  BPS     1       7.649   0.014   2.009  1.00  2.00      BPS  C  
+ATOM     38  C8  BPS     1       7.550   0.206   0.591  1.00  2.00      BPS  C  
+ATOM     50 O008 BPS     1      11.057   0.625  -5.732  1.00  1.00      BPS  O  
+ATOM     39  C9  BPS     1       8.467  -0.465  -0.218  1.00  2.00      BPS  C  
+ATOM     51 C010 BPS     1      10.803  -2.194  -3.339  1.00  1.00      BPS  C  
+ATOM     52 C012 BPS     1      10.708   0.608  -3.322  1.00  1.00      BPS  C  
+ATOM     53 C014 BPS     1      10.953  -1.477  -4.534  1.00  1.00      BPS  C  
+ATOM     54 C016 BPS     1      10.903  -0.080  -4.525  1.00  1.00      BPS  C  
+ATOM     55 S017 BPS     1      10.399  -2.427  -0.624  1.00  1.00      BPS  S  
+ATOM     45  H7  BPS     1       9.984  -2.411   2.279  1.00  2.00      BPS  H  
+ATOM     44  H8  BPS     1       8.595  -0.959   3.668  1.00  2.00      BPS  H  
+ATOM     43  H9  BPS     1       6.866   0.374   3.778  1.00  2.00      BPS  H  
+ATOM     41  H10 BPS     1       6.796   0.857   0.180  1.00  2.00      BPS  H  
+ATOM     40  H11 BPS     1       8.402  -0.371  -1.287  1.00  2.00      BPS  H  
+ATOM     56 H019 BPS     1      10.410   0.431  -1.198  1.00  1.00      BPS  H  
+ATOM     57 H021 BPS     1      10.854  -3.273  -3.359  1.00  1.00      BPS  H  
+ATOM     58 H023 BPS     1      10.675   1.687  -3.307  1.00  1.00      BPS  H  
+ATOM     59 H025 BPS     1      11.110  -1.999  -5.468  1.00  1.00      BPS  H  
+ATOM     60 H027 BPS     1      11.018   1.563  -5.534  1.00  1.00      BPS  H  
+CONECT   34   55   35   35   35
+CONECT   34   35   39   39   39
+CONECT   34   39
+CONECT   35   34   34   34   34
+CONECT   35   45   36   36   36
+CONECT   35   36
+CONECT   36   35   35   35   35
+CONECT   36   44   37   37   37
+CONECT   36   37
+CONECT   37   42   36   36   36
+CONECT   37   36   38   38   38
+CONECT   37   38
+CONECT   38   37   37   37   37
+CONECT   38   39   39   39   39
+CONECT   38   41
+CONECT   39   38   38   38   38
+CONECT   39   34   34   34   34
+CONECT   39   40
+CONECT   40   39
+CONECT   41   38
+CONECT   42   43   37
+CONECT   43   42
+CONECT   44   36
+CONECT   45   35
+CONECT   46   55
+CONECT   47   51   51   51   51
+CONECT   47   55   49   49   49
+CONECT   47   49
+CONECT   48   55
+CONECT   49   47   47   47   47
+CONECT   49   52   52   52   52
+CONECT   49   56
+CONECT   50   54   60
+CONECT   51   47   47   47   47
+CONECT   51   53   53   53   53
+CONECT   51   57
+CONECT   52   49   49   49   49
+CONECT   52   58   54   54   54
+CONECT   52   54
+CONECT   53   51   51   51   51
+CONECT   53   54   54   54   54
+CONECT   53   59
+CONECT   54   50   53   53   53
+CONECT   54   53   52   52   52
+CONECT   54   52
+CONECT   55   46   47   34   48
+CONECT   56   49
+CONECT   57   51
+CONECT   58   52
+CONECT   59   53
+CONECT   60   50
+END

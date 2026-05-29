@@ -1,0 +1,98 @@
+CRYST1   81.000   81.000   81.000  90.00  90.00  90.00 P 1           1
+ATOM     34  C1  BPB E   1      11.513  -2.861   0.126  1.00  0.00      LB7  C  
+ATOM     47  O1  BPB E   1       6.644   0.594   2.848  1.00  0.00      LB7  O  
+ATOM     35  C2  BPB E   1      10.213  -2.367  -0.540  1.00  0.00      LB7  C  
+ATOM     59  O2  BPB E   1      12.211  -0.256  -5.715  1.00  0.00      LB7  O  
+ATOM     36  C3  BPB E   1       9.289  -3.646  -0.773  1.00  0.00      LB7  C  
+ATOM     39  C4  BPB E   1       9.354  -1.456   0.413  1.00  0.00      LB7  C  
+ATOM     40  C5  BPB E   1       9.339  -1.685   1.815  1.00  0.00      LB7  C  
+ATOM     41  C6  BPB E   1       8.583  -0.834   2.593  1.00  0.00      LB7  C  
+ATOM     42  C7  BPB E   1       7.649   0.014   2.009  1.00  0.00      LB7  C  
+ATOM     66 C008 BPB E   1       8.201  -3.569  -1.883  1.00  0.00      LB7  C  
+ATOM     43  C8  BPB E   1       7.550   0.206   0.591  1.00  0.00      LB7  C  
+ATOM     44  C9  BPB E   1       8.467  -0.465  -0.218  1.00  0.00      LB7  C  
+ATOM     51  C10 BPB E   1      10.613  -1.793  -1.975  1.00  0.00      LB7  C  
+ATOM     52  C11 BPB E   1      10.874  -2.610  -3.092  1.00  0.00      LB7  C  
+ATOM     53  C12 BPB E   1      11.391  -2.166  -4.285  1.00  0.00      LB7  C  
+ATOM     54  C13 BPB E   1      11.616  -0.819  -4.508  1.00  0.00      LB7  C  
+ATOM     55  C14 BPB E   1      11.358   0.100  -3.443  1.00  0.00      LB7  C  
+ATOM     56  C15 BPB E   1      10.814  -0.383  -2.197  1.00  0.00      LB7  C  
+ATOM     63  H1  BPB E   1      12.380  -2.785  -0.565  1.00  0.00      LB7  H  
+ATOM     64  H2  BPB E   1      11.450  -3.928   0.404  1.00  0.00      LB7  H  
+ATOM     65  H3  BPB E   1      11.784  -2.269   1.024  1.00  0.00      LB7  H  
+ATOM     37  H4  BPB E   1       8.622  -3.847   0.089  1.00  0.00      LB7  H  
+ATOM     38  H5  BPB E   1       9.922  -4.543  -0.928  1.00  0.00      LB7  H  
+ATOM     50  H7  BPB E   1       9.984  -2.411   2.279  1.00  0.00      LB7  H  
+ATOM     49  H8  BPB E   1       8.595  -0.959   3.668  1.00  0.00      LB7  H  
+ATOM     48  H9  BPB E   1       6.866   0.374   3.778  1.00  0.00      LB7  H  
+ATOM     46  H10 BPB E   1       6.796   0.857   0.180  1.00  0.00      LB7  H  
+ATOM     45  H11 BPB E   1       8.402  -0.371  -1.287  1.00  0.00      LB7  H  
+ATOM     62  H12 BPB E   1      10.749  -3.681  -2.986  1.00  0.00      LB7  H  
+ATOM     61  H13 BPB E   1      11.606  -2.876  -5.070  1.00  0.00      LB7  H  
+ATOM     60  H14 BPB E   1      12.795  -0.940  -6.103  1.00  0.00      LB7  H  
+ATOM     58  H15 BPB E   1      11.542   1.151  -3.580  1.00  0.00      LB7  H  
+ATOM     57  H16 BPB E   1      10.676   0.317  -1.392  1.00  0.00      LB7  H  
+ATOM     67 H024 BPB E   1       7.497  -4.422  -1.775  1.00  0.00      LB7  H  
+ATOM     68 H025 BPB E   1       8.606  -3.618  -2.909  1.00  0.00      LB7  H  
+ATOM     69 H026 BPB E   1       7.613  -2.632  -1.782  1.00  0.00      LB7  H  
+CONECT   34   35   63   64   65
+CONECT   35   34   36   39   51
+CONECT   36   35   66   37   38
+CONECT   37   36
+CONECT   38   36
+CONECT   39   35   40   40   40
+CONECT   39   40   44   44   44
+CONECT   39   44
+CONECT   40   39   39   39   39
+CONECT   40   41   41   41   41
+CONECT   40   50
+CONECT   41   40   40   40   40
+CONECT   41   42   42   42   42
+CONECT   41   49
+CONECT   42   41   41   41   41
+CONECT   42   47   43   43   43
+CONECT   42   43
+CONECT   43   42   42   42   42
+CONECT   43   46   44   44   44
+CONECT   43   44
+CONECT   44   39   39   39   39
+CONECT   44   43   43   43   43
+CONECT   44   45
+CONECT   45   44
+CONECT   46   43
+CONECT   47   48   42
+CONECT   48   47
+CONECT   49   41
+CONECT   50   40
+CONECT   51   35   52   52   52
+CONECT   51   52   56   56   56
+CONECT   51   56
+CONECT   52   51   51   51   51
+CONECT   52   62   53   53   53
+CONECT   52   53
+CONECT   53   52   52   52   52
+CONECT   53   61   54   54   54
+CONECT   53   54
+CONECT   54   59   53   53   53
+CONECT   54   53   55   55   55
+CONECT   54   55
+CONECT   55   54   54   54   54
+CONECT   55   56   56   56   56
+CONECT   55   58
+CONECT   56   51   51   51   51
+CONECT   56   55   55   55   55
+CONECT   56   57
+CONECT   57   56
+CONECT   58   55
+CONECT   59   60   54
+CONECT   60   59
+CONECT   61   53
+CONECT   62   52
+CONECT   63   34
+CONECT   64   34
+CONECT   65   34
+CONECT   66   36   67   68   69
+CONECT   67   66
+CONECT   68   66
+CONECT   69   66
+END
